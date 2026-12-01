@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "Use when the user asks to extract, transcribe, tabulate, summarize, deduplicate, or analyze text, numbers, or tables from images, screenshots, scans, or local attachments, especially for 图片转表、截图OCR、多图识别、表格提取、空单元格校验、合计核对、不确定项确认、本地附件, or before using image-derived data in calculations, charts, reports, comparisons, or record updates."
+}
